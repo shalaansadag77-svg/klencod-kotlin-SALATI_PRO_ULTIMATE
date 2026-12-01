@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">صلاتي برو</string>
+    <string name="widget_name">صلاتي برو — مواقيت الصلاة</string>
+    <string name="widget_description">يعرض الصلاة القادمة والعداد التنازلي ومواقيت الصلوات اليومية</string>
+</resources>

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "makkah",
+    "arabicName": "مكة المكرمة",
+    "englishName": "Makkah",
+    "countryArabic": "السعودية",
+    "countryEnglish": "Saudi Arabia",
+    "latitude": 21.4225,
+    "longitude": 39.8262,
+    "timeZoneId": "Asia/Riyadh"
+  },
+  {
+    "id": "madinah",
+    "arabicName": "المدينة المنورة",
+    "englishName": "Madinah",
+    "countryArabic": "السعودية",
+    "countryEnglish": "Saudi Arabia",
+    "latitude": 24.4672,
+    "longitude": 39.6112,
+    "timeZoneId": "Asia/Riyadh"
+  },
+  {
+    "id": "riyadh",
+    "arabicName": "الرياض",
+    "englishName": "Riyadh",
+    "countryArabic": "السعودية",
+    "countryEnglish": "Saudi Arabia",
+    "latitude": 24.7136,
+    "longitude": 46.6753,
+    "timeZoneId": "Asia/Riyadh"
+  },
+  {
+    "id": "jeddah",
+    "arabicName": "جدة",
+    "englishName": "Jeddah",
+    "countryArabic": "السعودية",
+    "countryEnglish": "Saudi Arabia",
+    "latitude": 21.4858,
+    "longitude": 39.1925,
+    "timeZoneId": "Asia/Riyadh"
+  },
+  {
+    "id": "sanaa",
+    "arabicName": "صنعاء",
+    "englishName": "Sana'a",
+    "countryArabic": "اليمن",
+    "countryEnglish": "Yemen",
+    "latitude": 15.3694,
+    "longitude": 44.191,
+    "timeZoneId": "Asia/Aden"
+  },
+  {
+    "id": "aden",
+    "arabicName": "عدن",
+    "englishName": "Aden",
+    "countryArabic": "اليمن",
+    "countryEnglish": "Yemen",
+    "latitude": 12.7855,
+    "longitude": 45.0187,
+    "timeZoneId": "Asia/Aden"
+  },
+  {
+    "id": "cairo",
+    "arabicName": "القاهرة",
+    "englishName": "Cairo",
+    "countryArabic": "مصر",
+    "countryEnglish": "Egypt",
+    "latitude": 30.0444,
+    "longitude": 31.2357,
+    "timeZoneId": "Africa/Cairo"
+  },
+  {
+    "id": "alexandria",
+    "arabicName": "الإسكندرية",
+    "englishName": "Alexandria",
+    "countryArabic": "مصر",
+    "countryEnglish": "Egypt",
+    "latitude": 31.2001,
+    "longitude": 29.9187,
+    "timeZoneId": "Africa/Cairo"
+  },
+  {
+    "id": "jerusalem",
+    "arabicName": "القدس",
+    "englishName": "Jerusalem",
+    "countryArabic": "فلسطين",
+    "countryEnglish": "Palestine",
+    "latitude": 31.7683,
+    "longitude": 35.2137,
+    "timeZoneId": "Asia/Jerusalem"
+  },
+  {
+    "id": "amman",
+    "arabicName": "عمّان",
+    "englishName": "Amman",
+    "countryArabic": "الأردن",
+    "countryEnglish": "Jordan",
+    "latitude": 31.9454,
+    "longitude": 35.9284,
+    "timeZoneId": "Asia/Amman"
+  },
+  {
+    "id": "damascus",
+    "arabicName": "دمشق",
+    "englishName": "Damascus",
+    "countryArabic": "سوريا",
+    "countryEnglish": "Syria",
+    "latitude": 33.5138,
+    "longitude": 36.2765,
+    "timeZoneId": "Asia/Damascus"
+  },
+  {
+    "id": "baghdad",
+    "arabicName": "بغداد",
+    "englishName": "Baghdad",
+    "countryArabic": "العراق",
+    "countryEnglish": "Iraq",
+    "latitude": 33.3152,
+    "longitude": 44.3661,
+    "timeZoneId": "Asia/Baghdad"
+  },
+  {
+    "id": "dubai",
+    "arabicName": "دبي",
+    "englishName": "Dubai",
+    "countryArabic": "الإمارات",
+    "countryEnglish": "UAE",
+    "latitude": 25.2048,
+    "longitude": 55.2708,
+    "timeZoneId": "Asia/Dubai"
+  },
+  {
+    "id": "abudhabi",
+    "arabicName": "أبوظبي",
+    "englishName": "Abu Dhabi",
+    "countryArabic": "الإمارات",
+    "countryEnglish": "UAE",
+    "latitude": 24.4539,
+    "longitude": 54.3773,
+    "timeZoneId": "Asia/Dubai"
+  },
+  {
+    "id": "doha",
+    "arabicName": "الدوحة",
+    "englishName": "Doha",
+    "countryArabic": "قطر",
+    "countryEnglish": "Qatar",
+    "latitude": 25.2854,
+    "longitude": 51.531,
+    "timeZoneId": "Asia/Qatar"
+  },
+  {
+    "id": "kuwait",
+    "arabicName": "مدينة الكويت",
+    "englishName": "Kuwait City",
+    "countryArabic": "الكويت",
+    "countryEnglish": "Kuwait",
+    "latitude": 29.3759,
+    "longitude": 47.9774,
+    "timeZoneId": "Asia/Kuwait"
+  },
+  {
+    "id": "muscat",
+    "arabicName": "مسقط",
+    "englishName": "Muscat",
+    "countryArabic": "عُمان",
+    "countryEnglish": "Oman",
+    "latitude": 23.588,
+    "longitude": 58.3829,
+    "timeZoneId": "Asia/Muscat"
+  },
+  {
+    "id": "manama",
+    "arabicName": "المنامة",
+    "englishName": "Manama",
+    "countryArabic": "البحرين",
+    "countryEnglish": "Bahrain",
+    "latitude": 26.2285,
+    "longitude": 50.586,
+    "timeZoneId": "Asia/Bahrain"
+  },
+  {
+    "id": "casablanca",
+    "arabicName": "الدار البيضاء",
+    "englishName": "Casablanca",
+    "countryArabic": "المغرب",
+    "countryEnglish": "Morocco",
+    "latitude": 33.5731,
+    "longitude": -7.5898,
+    "timeZoneId": "Africa/Casablanca"
+  },
+  {
+    "id": "tunis",
+    "arabicName": "تونس",
+    "englishName": "Tunis",
+    "countryArabic": "تونس",
+    "countryEnglish": "Tunisia",
+    "latitude": 36.8065,
+    "longitude": 10.1815,
+    "timeZoneId": "Africa/Tunis"
+  },
+  {
+    "id": "algiers",
+    "arabicName": "الجزائر",
+    "englishName": "Algiers",
+    "countryArabic": "الجزائر",
+    "countryEnglish": "Algeria",
+    "latitude": 36.7538,
+    "longitude": 3.0588,
+    "timeZoneId": "Africa/Algiers"
+  },
+  {
+    "id": "khartoum",
+    "arabicName": "الخرطوم",
+    "englishName": "Khartoum",
+    "countryArabic": "السودان",
+    "countryEnglish": "Sudan",
+    "latitude": 15.5007,
+    "longitude": 32.5599,
+    "timeZoneId": "Africa/Khartoum"
+  },
+  {
+    "id": "istanbul",
+    "arabicName": "إسطنبول",
+    "englishName": "Istanbul",
+    "countryArabic": "تركيا",
+    "countryEnglish": "Turkey",
+    "latitude": 41.0082,
+    "longitude": 28.9784,
+    "timeZoneId": "Europe/Istanbul"
+  },
+  {
+    "id": "london",
+    "arabicName": "لندن",
+    "englishName": "London",
+    "countryArabic": "المملكة المتحدة",
+    "countryEnglish": "United Kingdom",
+    "latitude": 51.5072,
+    "longitude": -0.1276,
+    "timeZoneId": "Europe/London"
+  },
+  {
+    "id": "paris",
+    "arabicName": "باريس",
+    "englishName": "Paris",
+    "countryArabic": "فرنسا",
+    "countryEnglish": "France",
+    "latitude": 48.8566,
+    "longitude": 2.3522,
+    "timeZoneId": "Europe/Paris"
+  },
+  {
+    "id": "berlin",
+    "arabicName": "برلين",
+    "englishName": "Berlin",
+    "countryArabic": "ألمانيا",
+    "countryEnglish": "Germany",
+    "latitude": 52.52,
+    "longitude": 13.405,
+    "timeZoneId": "Europe/Berlin"
+  },
+  {
+    "id": "newyork",
+    "arabicName": "نيويورك",
+    "englishName": "New York",
+    "countryArabic": "الولايات المتحدة",
+    "countryEnglish": "USA",
+    "latitude": 40.7128,
+    "longitude": -74.006,
+    "timeZoneId": "America/New_York"
+  },
+  {
+    "id": "toronto",
+    "arabicName": "تورونتو",
+    "englishName": "Toronto",
+    "countryArabic": "كندا",
+    "countryEnglish": "Canada",
+    "latitude": 43.6532,
+    "longitude": -79.3832,
+    "timeZoneId": "America/Toronto"
+  },
+  {
+    "id": "kualalumpur",
+    "arabicName": "كوالالمبور",
+    "englishName": "Kuala Lumpur",
+    "countryArabic": "ماليزيا",
+    "countryEnglish": "Malaysia",
+    "latitude": 3.139,
+    "longitude": 101.6869,
+    "timeZoneId": "Asia/Kuala_Lumpur"
+  },
+  {
+    "id": "jakarta",
+    "arabicName": "جاكرتا",
+    "englishName": "Jakarta",
+    "countryArabic": "إندونيسيا",
+    "countryEnglish": "Indonesia",
+    "latitude": -6.2088,
+    "longitude": 106.8456,
+    "timeZoneId": "Asia/Jakarta"
+  },
+  {
+    "id": "karachi",
+    "arabicName": "كراتشي",
+    "englishName": "Karachi",
+    "countryArabic": "باكستان",
+    "countryEnglish": "Pakistan",
+    "latitude": 24.8607,
+    "longitude": 67.0011,
+    "timeZoneId": "Asia/Karachi"
+  },
+  {
+    "id": "sydney",
+    "arabicName": "سيدني",
+    "englishName": "Sydney",
+    "countryArabic": "أستراليا",
+    "countryEnglish": "Australia",
+    "latitude": -33.8688,
+    "longitude": 151.2093,
+    "timeZoneId": "Australia/Sydney"
+  }
+]

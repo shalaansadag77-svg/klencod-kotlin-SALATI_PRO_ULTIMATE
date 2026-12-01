@@ -1,0 +1,382 @@
+[
+  {
+    "surahNumber": 1,
+    "ayahs": [
+      {
+        "surahNumber": 1,
+        "ayahNumber": 1,
+        "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
+      },
+      {
+        "surahNumber": 1,
+        "ayahNumber": 2,
+        "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
+      },
+      {
+        "surahNumber": 1,
+        "ayahNumber": 3,
+        "text": "الرَّحْمَٰنِ الرَّحِيمِ"
+      },
+      {
+        "surahNumber": 1,
+        "ayahNumber": 4,
+        "text": "مَالِكِ يَوْمِ الدِّينِ"
+      },
+      {
+        "surahNumber": 1,
+        "ayahNumber": 5,
+        "text": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+      },
+      {
+        "surahNumber": 1,
+        "ayahNumber": 6,
+        "text": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ"
+      },
+      {
+        "surahNumber": 1,
+        "ayahNumber": 7,
+        "text": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 97,
+    "ayahs": [
+      {
+        "surahNumber": 97,
+        "ayahNumber": 1,
+        "text": "إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ"
+      },
+      {
+        "surahNumber": 97,
+        "ayahNumber": 2,
+        "text": "وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ"
+      },
+      {
+        "surahNumber": 97,
+        "ayahNumber": 3,
+        "text": "لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ"
+      },
+      {
+        "surahNumber": 97,
+        "ayahNumber": 4,
+        "text": "تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ"
+      },
+      {
+        "surahNumber": 97,
+        "ayahNumber": 5,
+        "text": "سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 103,
+    "ayahs": [
+      {
+        "surahNumber": 103,
+        "ayahNumber": 1,
+        "text": "وَالْعَصْرِ"
+      },
+      {
+        "surahNumber": 103,
+        "ayahNumber": 2,
+        "text": "إِنَّ الْإِنسَانَ لَفِي خُسْرٍ"
+      },
+      {
+        "surahNumber": 103,
+        "ayahNumber": 3,
+        "text": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 105,
+    "ayahs": [
+      {
+        "surahNumber": 105,
+        "ayahNumber": 1,
+        "text": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ"
+      },
+      {
+        "surahNumber": 105,
+        "ayahNumber": 2,
+        "text": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ"
+      },
+      {
+        "surahNumber": 105,
+        "ayahNumber": 3,
+        "text": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ"
+      },
+      {
+        "surahNumber": 105,
+        "ayahNumber": 4,
+        "text": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ"
+      },
+      {
+        "surahNumber": 105,
+        "ayahNumber": 5,
+        "text": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 106,
+    "ayahs": [
+      {
+        "surahNumber": 106,
+        "ayahNumber": 1,
+        "text": "لِإِيلَافِ قُرَيْشٍ"
+      },
+      {
+        "surahNumber": 106,
+        "ayahNumber": 2,
+        "text": "إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ"
+      },
+      {
+        "surahNumber": 106,
+        "ayahNumber": 3,
+        "text": "فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ"
+      },
+      {
+        "surahNumber": 106,
+        "ayahNumber": 4,
+        "text": "الَّذِي أَطْعَمَهُم مِّن جُوعٍ وَآمَنَهُم مِّنْ خَوْفٍ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 107,
+    "ayahs": [
+      {
+        "surahNumber": 107,
+        "ayahNumber": 1,
+        "text": "أَرَأَيْتَ الَّذِي يُكَذِّبُ بِالدِّينِ"
+      },
+      {
+        "surahNumber": 107,
+        "ayahNumber": 2,
+        "text": "فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ"
+      },
+      {
+        "surahNumber": 107,
+        "ayahNumber": 3,
+        "text": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ الْمِسْكِينِ"
+      },
+      {
+        "surahNumber": 107,
+        "ayahNumber": 4,
+        "text": "فَوَيْلٌ لِّلْمُصَلِّينَ"
+      },
+      {
+        "surahNumber": 107,
+        "ayahNumber": 5,
+        "text": "الَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ"
+      },
+      {
+        "surahNumber": 107,
+        "ayahNumber": 6,
+        "text": "الَّذِينَ هُمْ يُرَاءُونَ"
+      },
+      {
+        "surahNumber": 107,
+        "ayahNumber": 7,
+        "text": "وَيَمْنَعُونَ الْمَاعُونَ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 108,
+    "ayahs": [
+      {
+        "surahNumber": 108,
+        "ayahNumber": 1,
+        "text": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ"
+      },
+      {
+        "surahNumber": 108,
+        "ayahNumber": 2,
+        "text": "فَصَلِّ لِرَبِّكَ وَانْحَرْ"
+      },
+      {
+        "surahNumber": 108,
+        "ayahNumber": 3,
+        "text": "إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 109,
+    "ayahs": [
+      {
+        "surahNumber": 109,
+        "ayahNumber": 1,
+        "text": "قُلْ يَا أَيُّهَا الْكَافِرُونَ"
+      },
+      {
+        "surahNumber": 109,
+        "ayahNumber": 2,
+        "text": "لَا أَعْبُدُ مَا تَعْبُدُونَ"
+      },
+      {
+        "surahNumber": 109,
+        "ayahNumber": 3,
+        "text": "وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ"
+      },
+      {
+        "surahNumber": 109,
+        "ayahNumber": 4,
+        "text": "وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ"
+      },
+      {
+        "surahNumber": 109,
+        "ayahNumber": 5,
+        "text": "وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ"
+      },
+      {
+        "surahNumber": 109,
+        "ayahNumber": 6,
+        "text": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 110,
+    "ayahs": [
+      {
+        "surahNumber": 110,
+        "ayahNumber": 1,
+        "text": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ"
+      },
+      {
+        "surahNumber": 110,
+        "ayahNumber": 2,
+        "text": "وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا"
+      },
+      {
+        "surahNumber": 110,
+        "ayahNumber": 3,
+        "text": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا"
+      }
+    ]
+  },
+  {
+    "surahNumber": 111,
+    "ayahs": [
+      {
+        "surahNumber": 111,
+        "ayahNumber": 1,
+        "text": "تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ"
+      },
+      {
+        "surahNumber": 111,
+        "ayahNumber": 2,
+        "text": "مَا أَغْنَىٰ عَنْهُ مَالُهُ وَمَا كَسَبَ"
+      },
+      {
+        "surahNumber": 111,
+        "ayahNumber": 3,
+        "text": "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ"
+      },
+      {
+        "surahNumber": 111,
+        "ayahNumber": 4,
+        "text": "وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ"
+      },
+      {
+        "surahNumber": 111,
+        "ayahNumber": 5,
+        "text": "فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 112,
+    "ayahs": [
+      {
+        "surahNumber": 112,
+        "ayahNumber": 1,
+        "text": "قُلْ هُوَ اللَّهُ أَحَدٌ"
+      },
+      {
+        "surahNumber": 112,
+        "ayahNumber": 2,
+        "text": "اللَّهُ الصَّمَدُ"
+      },
+      {
+        "surahNumber": 112,
+        "ayahNumber": 3,
+        "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+      },
+      {
+        "surahNumber": 112,
+        "ayahNumber": 4,
+        "text": "وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 113,
+    "ayahs": [
+      {
+        "surahNumber": 113,
+        "ayahNumber": 1,
+        "text": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ"
+      },
+      {
+        "surahNumber": 113,
+        "ayahNumber": 2,
+        "text": "مِن شَرِّ مَا خَلَقَ"
+      },
+      {
+        "surahNumber": 113,
+        "ayahNumber": 3,
+        "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+      },
+      {
+        "surahNumber": 113,
+        "ayahNumber": 4,
+        "text": "وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ"
+      },
+      {
+        "surahNumber": 113,
+        "ayahNumber": 5,
+        "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+      }
+    ]
+  },
+  {
+    "surahNumber": 114,
+    "ayahs": [
+      {
+        "surahNumber": 114,
+        "ayahNumber": 1,
+        "text": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ"
+      },
+      {
+        "surahNumber": 114,
+        "ayahNumber": 2,
+        "text": "مَلِكِ النَّاسِ"
+      },
+      {
+        "surahNumber": 114,
+        "ayahNumber": 3,
+        "text": "إِلَٰهِ النَّاسِ"
+      },
+      {
+        "surahNumber": 114,
+        "ayahNumber": 4,
+        "text": "مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ"
+      },
+      {
+        "surahNumber": 114,
+        "ayahNumber": 5,
+        "text": "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ"
+      },
+      {
+        "surahNumber": 114,
+        "ayahNumber": 6,
+        "text": "مِنَ الْجِنَّةِ وَالنَّاسِ"
+      }
+    ]
+  }
+]

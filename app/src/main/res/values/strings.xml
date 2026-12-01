@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Salati Pro</string>
+    <string name="widget_name">Salati Pro — Prayer Times</string>
+    <string name="widget_description">Shows next prayer countdown and daily prayer schedule</string>
+</resources>

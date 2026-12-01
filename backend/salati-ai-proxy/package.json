@@ -1,0 +1,12 @@
+{
+  "name": "salati-ai-proxy",
+  "version": "1.0.0",
+  "description": "Secure streaming AI proxy for SALATI PRO Android app (protects API keys, enforces auth & rate limiting)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}
