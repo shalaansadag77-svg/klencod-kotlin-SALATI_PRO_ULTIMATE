@@ -267,7 +267,8 @@ fun SalatiAiScreen(
                         ) {
                             StatusPill(
                                 text = if (isOnline) "متصل بالإنترنت" else "دون إنترنت",
-                                accent = if (isOnline) EmeraldBright else Color(0xFF94A3B8)
+                                containerColor = (if (isOnline) EmeraldBright else Color(0xFF94A3B8)).copy(alpha = 0.22f),
+                                contentColor = Color.White
                             )
                             StatusPill(
                                 text = when (activeEngine) {
@@ -276,7 +277,8 @@ fun SalatiAiScreen(
                                     ActiveAiEngineType.VERIFIED_LOCAL_KB -> "مرجع محلي"
                                     ActiveAiEngineType.UNAVAILABLE -> "غير مهيّأ"
                                 },
-                                accent = engineAccent
+                                containerColor = engineAccent.copy(alpha = 0.25f),
+                                contentColor = Color.White
                             )
                         }
                         Text(
@@ -679,7 +681,7 @@ fun SalatiAiScreen(
                     )
                     if (modelState.installedModelFile != null) {
                         Text(
-                            "الملف المثبّت: ${modelState.installedModelFile!!.name} (${modelState.installedSizeMb} MB)",
+                            "الملف المثبّت: ${modelState.installedModelFile!!.name} (${"%.1f".format(modelState.installedFileSizeMb)} MB)",
                             style = MaterialTheme.typography.bodySmall
                         )
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -724,14 +726,14 @@ fun SalatiAiScreen(
                         modifier = Modifier.fillMaxWidth()
                     )
 
-                    if (modelState.isDownloading) {
+                    if (modelState.isBusy) {
                         LinearProgressIndicator(
-                            progress = { modelState.downloadProgress.coerceIn(0f, 1f) },
+                            progress = { (modelState.downloadProgressPercent / 100f).coerceIn(0f, 1f) },
                             modifier = Modifier.fillMaxWidth(),
                             color = EmeraldPrimary
                         )
                         Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
-                            Text("${(modelState.downloadProgress * 100).toInt()}%", style = MaterialTheme.typography.labelSmall)
+                            Text("${modelState.downloadProgressPercent}%", style = MaterialTheme.typography.labelSmall)
                             TextButton(onClick = { viewModel.cancelModelDownload() }) {
                                 Text("إلغاء التنزيل", color = AlertRed)
                             }
